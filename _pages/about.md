@@ -50,6 +50,7 @@ Yikuan Hu\*, **Wei Zhang**\*, Xinyu Yang\*, Zixiang Xu\*, Guo Li\*, Nikolay Aris
 
 
 # 🎖 Honors and Awards
+- *2026.06*: &nbsp;🎉🎉  First Class Award for Excellent Bachelor's Dissertation, Sichuan University.
 - *2025.10*: &nbsp;🎉🎉  Outstanding Graduates of Sichuan University.
 - *2024.12*: &nbsp;🎉🎉  Tencent Scholarship.
 - *2024.4*: &nbsp;🎉🎉 Huawei Smart Pedestal Scholarship.
