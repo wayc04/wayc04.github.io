@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Wei Zhang(张唯) is an undergraduate student at the College of Computer Science, Sichuan University, expected to graduate in 2026. Under the guidance of [Associate Professor Wei Ju](https://juweipku.github.io), he is conducting interdisciplinary research at the intersection of Graph Neural Networks (GNN), Large Language Model (LLM), and AI-driven scientific discovery (AI4SCI).
+Wei Zhang (张唯) is a recent graduate from Sichuan University (B.E., 2026) and an incoming Master's student at the College of Computer Science, Sichuan University. Under the guidance of [Associate Professor Wei Ju](https://juweipku.github.io), his research interests lie at the intersection of Graph Neural Networks (GNNs), Large Language Models (LLMs), and AI for Science (AI4Science).
 
 # 🔥 News
 - *2026.05*: &nbsp;🎉🎉 One paper has been accepted by ICML 2026!. 
@@ -57,7 +57,7 @@ Yikuan Hu\*, **Wei Zhang**\*, Xinyu Yang\*, Zixiang Xu\*, Guo Li\*, Nikolay Aris
 - *2023.12*: &nbsp;🎉🎉  Zilizhidong Scholarship.
 
 # 📖 Educations
-- *2022.09 - 2026.06 (now)*, B.E. Candidate in Computer Science, College of Computer Science, Sichuan University \| GPA: 3.90/4.00
+- *Sep 2022 - Jun 2026*, B.E. in Computer Science, College of Computer Science, Sichuan University \| GPA: 3.90/4.00
 
 # 💻 Internships
 - **Research Intern - Graph Neural Networks (GNNs)**  
