@@ -50,14 +50,14 @@ Yikuan Hu\*, **Wei Zhang**\*, Xinyu Yang\*, Zixiang Xu\*, Guo Li\*, Nikolay Aris
 
 
 # 🎖 Honors and Awards
-- *2026.06*: &nbsp;🎉🎉  First Class Award for Excellent Bachelor's Dissertation, Sichuan University.
+- *2026.06*: &nbsp;🎉🎉  First Class Award for Excellent Bachelor's Dissertation, Sichuan University (Top 1%).
 - *2025.10*: &nbsp;🎉🎉  Outstanding Graduates of Sichuan University.
 - *2024.12*: &nbsp;🎉🎉  Tencent Scholarship.
 - *2024.4*: &nbsp;🎉🎉 Huawei Smart Pedestal Scholarship.
 - *2023.12*: &nbsp;🎉🎉  Zilizhidong Scholarship.
 
 # 📖 Educations
-- *Sep 2022 - Jun 2026*, B.E. in Computer Science, College of Computer Science, Sichuan University \| GPA: 3.90/4.00
+- *Sep 2022 - Jun 2026*, B.E. in Computer Science, College of Computer Science (Honorary Program), Sichuan University \| GPA: 3.90/4.00
 
 # 💻 Internships
 - **Research Intern - Graph Neural Networks (GNNs)**  
