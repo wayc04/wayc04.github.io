@@ -20,6 +20,7 @@ redirect_from:
 Wei Zhang (张唯) is a recent graduate from Sichuan University (B.E., 2026) and an incoming Master's student at the College of Computer Science, Sichuan University. Under the guidance of [Associate Professor Wei Ju](https://juweipku.github.io), his research interests lie at the intersection of Graph Neural Networks (GNNs), Large Language Models (LLMs), and AI for Science (AI4Science).
 
 # 🔥 News
+- *2026.08*: &nbsp;🎉🎉 One paper has been accepted by Artificial Intelligence!. 
 - *2026.05*: &nbsp;🎉🎉 One paper has been accepted by ICML 2026!. 
 - *2025.11*: &nbsp;🎉🎉 One paper has been accepted by AAAI 2026!. 
 - *2024.10*: &nbsp;🎉🎉 One paper has been accepted by TRB 2025!. 
