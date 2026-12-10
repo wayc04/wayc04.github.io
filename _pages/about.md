@@ -51,6 +51,7 @@ Yikuan Hu\*, **Wei Zhang**\*, Xinyu Yang\*, Zixiang Xu\*, Guo Li\*, Nikolay Aris
 
 
 # 🎖 Honors and Awards
+- *2026.12*: &nbsp;🎉🎉  National Scholarship (Top 1%).
 - *2026.06*: &nbsp;🎉🎉  First Class Award for Excellent Bachelor's Dissertation, Sichuan University (Top 1%).
 - *2025.10*: &nbsp;🎉🎉  Outstanding Graduates of Sichuan University.
 - *2024.12*: &nbsp;🎉🎉  Tencent Scholarship.
